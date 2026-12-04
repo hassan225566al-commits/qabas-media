@@ -51,6 +51,32 @@
     "channels": 1,
     "bitrate_kbps": 210
    }
+  },
+  {
+   "tag": "2026-12-05-la-tayas",
+   "title": "مهما كثرت ذنوبك… لا تيأس",
+   "url": "https://raw.githubusercontent.com/hassan225566al-commits/qabas-media/9f42cf98c7e0b9f452f13b6d391ef9e4a4f1328f/videos/2026-12-05-la-tayas/final.mp4",
+   "commit": "9f42cf98c7e0b9f452f13b6d391ef9e4a4f1328f",
+   "approved": "2026-12-04",
+   "sha256": "571fce7247c910d66919dbc8c399d5ee9de849c3690b9ba34ad2214fa2c06524",
+   "bytes": 68630122,
+   "duration_s": 33.7,
+   "bitrate_kbps": 16292,
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "pix_fmt": "yuv420p",
+    "bitrate_kbps": 15999
+   },
+   "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bitrate_kbps": 284
+   }
   }
  ]
 }
