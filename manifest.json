@@ -77,6 +77,32 @@
     "channels": 2,
     "bitrate_kbps": 284
    }
+  },
+  {
+   "tag": "2026-12-07-tasbeeh",
+   "title": null,
+   "url": "https://raw.githubusercontent.com/hassan225566al-commits/qabas-media/7b11cc0d70a0a6c48bedfd6db68a011943067d27/videos/2026-12-07-tasbeeh/final.mp4",
+   "commit": "7b11cc0d70a0a6c48bedfd6db68a011943067d27",
+   "approved": "2026-12-07",
+   "sha256": "661c5d1868f4cdf74f1942cddce7e565626084c851662da56665746600eb56e6",
+   "bytes": 43438985,
+   "duration_s": 23.4,
+   "bitrate_kbps": 14851,
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "pix_fmt": "yuv420p",
+    "bitrate_kbps": 14707
+   },
+   "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bitrate_kbps": 135
+   }
   }
  ]
 }
