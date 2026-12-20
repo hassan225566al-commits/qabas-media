@@ -155,6 +155,32 @@
     "channels": 2,
     "bitrate_kbps": 107
    }
+  },
+  {
+   "tag": "2026-12-13-kalimatan-voice",
+   "title": "كلمتان ثقيلتان في الميزان (صوت بدر)",
+   "url": "https://raw.githubusercontent.com/hassan225566al-commits/qabas-media/640d36b3e00b4ca873309e1d5c7ed6336d4e2181/videos/2026-12-13-kalimatan-voice/final.mp4",
+   "commit": "640d36b3e00b4ca873309e1d5c7ed6336d4e2181",
+   "approved": "2026-12-20",
+   "sha256": "13ba69574670886ea6f3fd9132130f62c0b57386badd3f5d7ea92484cd792ec0",
+   "bytes": 51351086,
+   "duration_s": 27.471,
+   "bitrate_kbps": 14954,
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "pix_fmt": "yuv420p",
+    "bitrate_kbps": 14709
+   },
+   "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bitrate_kbps": 247
+   }
   }
  ]
 }
